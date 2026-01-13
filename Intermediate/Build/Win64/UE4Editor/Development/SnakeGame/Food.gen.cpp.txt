@@ -1,0 +1,7 @@
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Intermediate\Build\Win64\UE4Editor\Development\SnakeGame\Definitions.SnakeGame.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Source\SnakeGame/Food.h
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Source\SnakeGame\Interactable.h
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Intermediate\Build\Win64\UE4Editor\Inc\SnakeGame\Interactable.generated.h
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Intermediate\Build\Win64\UE4Editor\Inc\SnakeGame\Food.generated.h

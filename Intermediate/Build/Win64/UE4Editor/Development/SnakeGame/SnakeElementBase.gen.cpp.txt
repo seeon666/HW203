@@ -1,0 +1,5 @@
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Intermediate\Build\Win64\UE4Editor\Development\SnakeGame\Definitions.SnakeGame.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Source\SnakeGame/SnakeElementBase.h
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Intermediate\Build\Win64\UE4Editor\Inc\SnakeGame\SnakeElementBase.generated.h

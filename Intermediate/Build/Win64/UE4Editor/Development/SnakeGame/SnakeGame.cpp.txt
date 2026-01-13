@@ -1,0 +1,2 @@
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Intermediate\Build\Win64\UE4Editor\Development\SnakeGame\Definitions.SnakeGame.h
+C:\Users\flesh\Downloads\modulesnake20-master\SnakeGame\Source\SnakeGame\SnakeGame.h
